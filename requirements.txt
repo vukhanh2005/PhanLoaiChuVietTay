@@ -1,0 +1,6 @@
+torch
+torchvision
+tensorflow
+keras
+pillow
+numpy
