@@ -23,6 +23,8 @@ python -m pip install -r requirements.txt
 
 Neu may khong nhan lenh `python`, hay cai Python tu https://www.python.org/downloads/ va chon `Add python.exe to PATH`.
 
+Trong thu muc du an nay da co file `python.cmd`, nen tren may hien tai co the mo CMD tai thu muc du an va go truc tiep `python main.py`.
+
 ## Train va mo GUI
 
 Train bang dataset import tu PyTorch:
